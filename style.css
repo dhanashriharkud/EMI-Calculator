@@ -1,0 +1,69 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+    width: 100%;
+    height:100vh;
+    background: linear-gradient(rgb(93, 135, 76),rgb(183, 156, 83),rgb(245, 135, 194));
+    display:grid;
+    place-content: center;
+}
+.container{
+    width: 450px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 4px 8px 6px rgba(47, 45, 45, 0.1);
+    padding: 25px;
+    transition: all ease-in 0.2s;
+}
+.container h2{
+    background: linear-gradient(rgb(152, 19, 204));
+    color:transparent;
+    background-clip: text;
+    margin-bottom: 26px;
+}
+.container form{
+    width:100%;
+    padding: 1%;
+}
+.container form .input-field{
+    width: 100%;
+    margin-bottom: 12px;
+}
+.container form .input-field label{
+    font-size: 14px;
+    font-weight: 450;
+}
+.container form .input-field input{
+    width: 100%;
+    margin-top: 5px;
+    padding: 9px;
+    border: 2px solid rgb(120, 12, 167);
+    border-radius: 3px;
+    outline: none;
+}
+.container form button{
+    width:100%;
+    padding: 9px;
+    margin-bottom: 9px;
+    margin-top: 9px;
+    background: linear-gradient(rgb(219, 104, 254),pink);
+    border-radius: 3px;
+    border: 2px solid rgb(120, 12, 167);
+    cursor: pointer;
+}
+.container .result{
+    width: 100%;
+    padding:1%;
+    transition: all ease-in 0.2s;
+}
+.container .result p{
+  margin-bottom: 9px;
+  text-align: start;
+}
+.container .result p span{
+    font-weight: 500;
+}
